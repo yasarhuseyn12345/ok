@@ -1,0 +1,147 @@
+.header{
+  background-color:#fff;
+  box-shadow:0 2px 4px black;
+}
+.container{
+         justify-content:space-between;
+            background-color: #ffc107; 
+            padding: 20px 30px;
+            display: flex;
+            gap: 15px;
+            align-items: center; 
+        }
+
+.left-section{
+  display:flex;
+}
+.tab-active{
+   padding:12px 25px;
+   border:none;
+   background: white;
+    cursor: pointer;
+  
+}
+.tab{
+  cursor:pointer;
+  padding: 12px 25px;
+    
+
+}
+.right-section{
+  display:flex;
+  gap:15px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 8px;   /* şəkil ilə yazı arası məsafə */
+}
+.icon{
+    width: 20px;
+    height: 20px;
+}
+.right-item{
+  background-color:bisque;
+  border-radius: 999px;
+padding: 12px 25px;
+}
+.left-item{
+  background-color:bisque;
+  border-radius: 999px;
+padding: 12px 25px;
+}
+.hero{
+display:flex;
+padding:40px;
+gap:30px;
+}
+.form-box{
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.form-box input,
+.form-box select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:6px;
+}
+.form-box button{
+background:#f5b400;
+border:none;
+padding:12px;
+width:100%;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+.countries{
+padding:60px;
+text-align:center;
+}
+
+.country-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.country-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.country-card img{
+width:100px;
+}
+.service-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* Для мобильных устройств */
+}
+
+.service-card {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+    font-family: sans-serif;
+}
+.h2{
+  justify-content:center;
+  display:flex;
+}
+.icon-box {
+    background-color: #ffc107; /* Фирменный желтый цвет */
+    aspect-ratio: 1 / 1; /* Делает блок квадратным */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.icon-box img {
+    width: 60%; /* Размер иконки внутри блока */
+    height: auto;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 10px 0 5px 0;
+    font-weight: bold;
+}
+
+p {
+    color: #666;
+}
